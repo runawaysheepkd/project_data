@@ -1,0 +1,6 @@
+{
+    "input_dim": 133,
+    "hidden_dim": 64,
+    "seq_len": 20,
+    "threshold": 0.002983886556001391
+}

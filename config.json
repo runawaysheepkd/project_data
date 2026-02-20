@@ -1,0 +1,22 @@
+{
+  "model_config": {
+    "module_name": "TransformerAutoEncoder",
+    "class_name": "TransformerAutoEncoder"
+  },
+  "data_paths": {
+    "save_dir": "./processed_data",
+    "loc_list_path": "location_list.csv",
+    "parquet_dir": "./logistics_data"
+  },
+  "properties": {
+    "seq_len": 20,
+    "hidden_dim": 64
+  },
+  "db_config": {
+    "host": "10.125.121.175",
+    "port": 5432,
+    "database": "barcodedb",
+    "user": "barcodeuser",
+    "password": "tiger12345@"
+  }
+}

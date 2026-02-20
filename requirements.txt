@@ -1,0 +1,9 @@
+fastapi==0.129.0
+uvicorn[standard]==0.40.0
+joblib==1.5.3
+numpy==2.4.2
+pandas==3.0.1
+psycopg[binary]==3.3.2
+scikit_learn==1.8.0
+torch==2.2.0+cu121
+tqdm==4.66.5
